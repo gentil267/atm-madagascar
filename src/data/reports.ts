@@ -76,4 +76,26 @@ export const reports: Report[] = [
     icon: "📄",
     color: "from-cyan-500 to-blue-600",
   },
+  {
+    id: 7,
+    title: "Certificat de conformité",
+    description:
+      "Certificat de conformité N°103-26/MPS/SG/DRPS-RIH délivré le 26 octobre 2026 par la Direction Régionale de la Population et des Solidarités de l'Ihorombe.",
+    type: "Document officiel",
+    date: "26 octobre 2026",
+    file: "/documents/certificat-conformite.pdf",
+    icon: "📄",
+    color: "from-green-500 to-teal-600",
+  },
+  {
+    id: 8,
+    title: "Récépissé préfectoral",
+    description:
+      "Récépissé de déclaration de constitution N°223-26/PREF/IHS/ASS délivré le 27 octobre 2026 par la Préfecture d'Ihosy.",
+    type: "Document officiel",
+    date: "27 octobre 2026",
+    file: "/documents/recepisse-prefectoral.pdf",
+    icon: "📄",
+    color: "from-blue-500 to-indigo-600",
+  },
 ];

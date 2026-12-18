@@ -2,6 +2,10 @@ export const organization = {
   nom: "Association de Travail et de Mutualité",
   sigle: "ATM",
   slogan: "Entraide • Solidarité • Développement",
+  message: "AGIR ENSEMBLE POUR UN AVENIR MEILLEUR",
+  devise: "Ensemble dans la solidarité, au service de notre prochain",
+  siteWeb: "https://atm-madagascar.vercel.app",
+  facebook: "https://www.facebook.com/ATM.Madagascar",
   president: "TSIAVELA Etienne",
   pays: "Madagascar",
   siege: "Ranotsara Nord, District d'Iakora, Région Ihorombe",
@@ -57,6 +61,20 @@ export const organization = {
       lieu: "Madagascar",
       description: "Certificat d'existence officiel de l'association",
     },
+    {
+      type: "Certificat de conformité",
+      numero: "N°103-26/MPS/SG/DRPS-RIH",
+      date: "26 octobre 2026",
+      lieu: "Direction Régionale de la Population et des Solidarités de l'Ihorombe",
+      description: "Certificat de conformité aux dispositions de l'Ordonnance n° 60-133 du 3 octobre 1960",
+    },
+    {
+      type: "Récépissé préfectoral",
+      numero: "N°223-26/PREF/IHS/ASS",
+      date: "27 octobre 2026",
+      lieu: "Préfecture d'Ihosy",
+      description: "Récépissé de déclaration de constitution de l'association",
+    },
   ],
   
   fiscal: {
@@ -68,7 +86,7 @@ export const organization = {
   
   contact: {
     telephone1: "+261 33 23 398 43",
-    telephone2: "+261 34 39 96 860",
+    telephone2: "+261 34 39 968 60",
     email: "atm.association26@gmail.com",
     whatsapp: "+261 33 23 398 43",
   },

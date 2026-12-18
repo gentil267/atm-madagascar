@@ -30,7 +30,7 @@ export const members: Member[] = [
   },
   {
     id: 3,
-    nom: "HANTA",
+    nom: "IHANTA",
     prenoms: "Clotilde",
     fonction: "Secrétaire 1",
     photo: "/images/members/membre-03.png",
@@ -92,14 +92,29 @@ export const members: Member[] = [
     photo: "/images/members/membre-10.png",
     bio: "Partage son expérience pour soutenir les projets de l'association.",
   },
-  {
-    id: 11,
-    nom: "NTWALI MURHANDIKIRE",
-    prenoms: "Gentil",
-    fonction: "Partenaire Technique Digital",
-    photo: "/images/members/gentil.png",
-    bio: "AI Solutions Specialist • Digital Innovation for Development. Basé à Bukavu (RDC), disponible pour collaboration à distance mondiale. Développeur de la plateforme ATM Madagascar.",
-    contact: "+243 977 374 844",
-    email: "ntwalimurhandikire@gmail.com",
-  },
 ];
+
+export interface TechnicalPartner {
+  id: number;
+  nom: string;
+  prenoms: string;
+  fonction: string;
+  photo: string;
+  bio: string;
+  contact: string;
+  email: string;
+}
+
+export const technicalPartner: TechnicalPartner = {
+  id: 1,
+  nom: "NTWALI MURHANDIKIRE",
+  prenoms: "Gentil",
+  fonction: "Partenaire Technique Digital",
+  photo: "/images/members/gentil.png",
+  bio: "AI Solutions Specialist • Digital Innovation for Development. Basé à Bukavu (RDC), disponible pour collaboration à distance mondiale. Développeur de la plateforme ATM Madagascar.",
+  contact: "+243 977 374 844",
+  email: "ntwalimurhandikire@gmail.com",
+};
+
+// Alias pour compatibilité avec l'ancien code
+export const allMembers = [...members, technicalPartner];

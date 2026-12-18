@@ -52,7 +52,7 @@ export const partnershipReasons: PartnershipReason[] = [
     icon: "👥",
     title: "Équipe engagée",
     description:
-      "Une équipe de 11 membres engagés, portée par une vision de solidarité née en 2012.",
+      "Un bureau de 10 membres engagés, appuyé par un Partenaire Technique Digital, portée par une vision de solidarité née en 2012.",
     color: "from-cyan-500 to-blue-600",
   },
 ];

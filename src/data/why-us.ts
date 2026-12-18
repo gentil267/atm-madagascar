@@ -44,7 +44,7 @@ export const whyUs: Reason[] = [
     icon: "👥",
     title: "Équipe engagée et expérimentée",
     description:
-      "Une équipe de 11 membres engagés, portée par une vision de solidarité née en 2012, avec une connaissance profonde du terrain et des besoins locaux.",
+      "Un bureau de 10 membres engagés, appuyé par un Partenaire Technique Digital, portée par une vision de solidarité née en 2012, avec une connaissance profonde du terrain et des besoins locaux.",
     color: "from-emerald-500 to-teal-600",
   },
   {
