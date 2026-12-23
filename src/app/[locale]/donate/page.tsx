@@ -12,12 +12,15 @@ export default function DonatePage() {
           <p className="text-lg md:text-xl opacity-95 max-w-3xl mx-auto">
             Votre soutien change des vies à Ranotsara Nord.
           </p>
+          <p className="text-xl md:text-2xl font-bold mt-6 text-yellow-300">
+            AGIR ENSEMBLE POUR UN AVENIR MEILLEUR
+          </p>
         </div>
       </section>
 
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6">
-          
+
           <div className="text-center mb-16">
             <span className="text-green-700 font-bold text-sm tracking-widest uppercase">
               Soutien
@@ -44,22 +47,86 @@ export default function DonatePage() {
             ))}
           </div>
 
-          <div className="bg-gradient-to-r from-green-700 to-blue-700 rounded-3xl p-10 text-white text-center shadow-2xl mb-16">
-            <div className="text-5xl mb-4">💚</div>
-            <h3 className="text-2xl md:text-3xl font-black mb-4">
-              Paiement en ligne bientôt disponible
-            </h3>
-            <p className="max-w-3xl mx-auto text-lg opacity-95 mb-8">
-              Nous travaillons sur les solutions de paiement en ligne sécurisées.
-              En attendant, contactez-nous directement.
-            </p>
-            <div className="flex flex-wrap gap-4 justify-center">
-              <a href={`tel:${organization.contact.telephone1}`} className="inline-block bg-yellow-400 text-gray-900 px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-2xl">
-                📞 Nous appeler
-              </a>
-              <a href={`mailto:${organization.contact.email}`} className="inline-block bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-green-700 transition-all">
-                📧 Nous écrire
-              </a>
+          {/* MOBILE MONEY */}
+          <div className="bg-gradient-to-r from-yellow-500 to-orange-500 rounded-3xl p-10 text-white shadow-2xl mb-8">
+            <div className="text-center mb-8">
+              <div className="text-5xl mb-4">📱</div>
+              <h3 className="text-2xl md:text-3xl font-black mb-2">
+                Mobile Money
+              </h3>
+              <p className="text-lg opacity-95">
+                Transfert rapide et sécurisé
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+              <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/30">
+                <p className="text-sm font-bold uppercase tracking-wider mb-2 opacity-90">Numéro 1</p>
+                <a href="tel:+261343996860" className="text-2xl md:text-3xl font-black hover:text-yellow-200 transition-colors">
+                  +261 34 39 96 860
+                </a>
+              </div>
+              <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/30">
+                <p className="text-sm font-bold uppercase tracking-wider mb-2 opacity-90">Numéro 2</p>
+                <a href="tel:+261332339843" className="text-2xl md:text-3xl font-black hover:text-yellow-200 transition-colors">
+                  +261 33 23 39 843
+                </a>
+              </div>
+            </div>
+
+            <div className="text-center mt-6 bg-white/20 backdrop-blur-sm rounded-2xl p-4 max-w-md mx-auto">
+              <p className="text-sm font-bold uppercase tracking-wider opacity-90 mb-1">Titulaire</p>
+              <p className="text-xl font-black">Etienne</p>
+            </div>
+          </div>
+
+          {/* COMPTE BANCAIRE */}
+          <div className="bg-gradient-to-r from-green-700 to-blue-700 rounded-3xl p-10 text-white shadow-2xl mb-16">
+            <div className="text-center mb-8">
+              <div className="text-5xl mb-4">🏦</div>
+              <h3 className="text-2xl md:text-3xl font-black mb-2">
+                Compte bancaire
+              </h3>
+              <p className="text-lg opacity-95">
+                Virement bancaire — BNI Madagascar
+              </p>
+            </div>
+
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 max-w-2xl mx-auto">
+              <div className="grid md:grid-cols-2 gap-4 text-sm md:text-base">
+                <div className="bg-white/10 rounded-xl p-4">
+                  <p className="text-xs uppercase tracking-wider opacity-80 mb-1">Banque</p>
+                  <p className="font-bold">BNI Madagascar</p>
+                </div>
+                <div className="bg-white/10 rounded-xl p-4">
+                  <p className="text-xs uppercase tracking-wider opacity-80 mb-1">Agence</p>
+                  <p className="font-bold">BNI Ihosy</p>
+                </div>
+                <div className="bg-white/10 rounded-xl p-4 md:col-span-2">
+                  <p className="text-xs uppercase tracking-wider opacity-80 mb-1">Titulaire</p>
+                  <p className="font-bold">Association de Travail et de Mutualité</p>
+                </div>
+                <div className="bg-white/10 rounded-xl p-4">
+                  <p className="text-xs uppercase tracking-wider opacity-80 mb-1">Code banque</p>
+                  <p className="font-bold font-mono">00005</p>
+                </div>
+                <div className="bg-white/10 rounded-xl p-4">
+                  <p className="text-xs uppercase tracking-wider opacity-80 mb-1">Code guichet</p>
+                  <p className="font-bold font-mono">00030</p>
+                </div>
+                <div className="bg-white/10 rounded-xl p-4">
+                  <p className="text-xs uppercase tracking-wider opacity-80 mb-1">Numéro de compte</p>
+                  <p className="font-bold font-mono">75155710001</p>
+                </div>
+                <div className="bg-white/10 rounded-xl p-4">
+                  <p className="text-xs uppercase tracking-wider opacity-80 mb-1">Clé RIB</p>
+                  <p className="font-bold font-mono">66</p>
+                </div>
+                <div className="bg-white/10 rounded-xl p-4 md:col-span-2">
+                  <p className="text-xs uppercase tracking-wider opacity-80 mb-1">IBAN</p>
+                  <p className="font-bold font-mono text-lg break-all">MG46000050003075155710001</p>
+                </div>
+              </div>
             </div>
           </div>
 

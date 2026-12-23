@@ -15,7 +15,7 @@ export const partners: Partner[] = [
     type: "ONG Internationale",
     country: "France 🇫🇷",
     description:
-      "ONG partenaire officiel d'ATM Madagascar. Collaboration active autour de l'autonomisation des femmes, de l'agriculture et de la formation à Ranotsara Nord. Première mission réalisée en décembre 2026.",
+      "VALORIA est une ONG internationale active dans le développement rural et l'accompagnement des initiatives agricoles et économiques. ATM Madagascar entretient avec cette organisation un partenariat actif, centré sur l'autonomisation économique des femmes, l'agriculture et la formation à Ranotsara Nord.",
     logo: "/images/partners/valoria.png",
     status: "confirmé",
   },
@@ -25,7 +25,7 @@ export const partners: Partner[] = [
     type: "Association",
     country: "France 🇫🇷",
     description:
-      "Association partenaire pour des formations destinées aux mères célibataires et aux jeunes filles en difficulté (coupe et couture, cuisine chinoise). Collaboration en cours.",
+      "La Vie Devant Toi est une association engagée dans l'accompagnement des mères célibataires et des jeunes filles en difficulté. ATM Madagascar poursuit avec cette structure des échanges en vue de développer des formations et un accompagnement adaptés aux bénéficiaires de Ranotsara Nord.",
     logo: "/images/partners/lvdt.png",
     status: "en cours",
   },
@@ -35,7 +35,7 @@ export const partners: Partner[] = [
     type: "ONG",
     country: "Madagascar 🇲🇬",
     description:
-      "ONG malgache partenaire. Mission prévue en janvier 2027 (reportée en raison des fortes pluies). Collaboration en cours.",
+      "L'ONG Fahazavana est une organisation malgache œuvrant dans le développement communautaire. ATM Madagascar entretient avec cette organisation une relation de collaboration, avec des perspectives d'actions conjointes au service des communautés vulnérables.",
     logo: "/images/partners/fahazavana.png",
     status: "en cours",
   },
@@ -45,7 +45,7 @@ export const partners: Partner[] = [
     type: "ONG Internationale",
     country: "France 🇫🇷",
     description:
-      "Organisation française accompagnant les associations dans l'accueil de volontaires en Service Civique. Démarche d'agrément en cours.",
+      "La Guilde Européenne du Raid est une organisation française accompagnant les associations dans l'accueil de volontaires en Service Civique. ATM Madagascar a engagé une démarche d'agrément auprès de cette organisation en vue de développer l'accueil de volontaires.",
     logo: "/images/partners/la-guilde.png",
     status: "en cours",
   },
@@ -55,37 +55,47 @@ export const partners: Partner[] = [
     type: "Réseau d'ONG",
     country: "RDC 🇨🇩",
     description:
-      "Collectif de Développement Intégré au Congo — Réseau d'organisations congolaises. Discussions en cours pour un partenariat.",
+      "Le CODIC (Collectif de Développement Intégré au Congo) est un réseau d'organisations congolaises engagées dans le développement communautaire. ATM Madagascar poursuit des échanges avec cette structure en vue d'explorer les possibilités de collaboration.",
     logo: "/images/partners/codic.png",
     status: "en cours",
   },
   {
     id: 6,
-    name: "GCC Connectors",
+    name: "GCC — Global Compassion Coalition",
     type: "Réseau International",
     country: "International 🌍",
     description:
-      "Global Compassion Coalition — Réseau international promouvant la compassion, le leadership humain et le développement communautaire. Inscription en cours.",
+      "La Global Compassion Coalition est un réseau international promouvant la compassion, le leadership humain et le développement communautaire. ATM Madagascar participe activement à cet espace communautaire international via la plateforme HomeGround et le programme GCC Connectors.",
     logo: "/images/partners/gcc.png",
     status: "en cours",
   },
   {
     id: 7,
+    name: "OEMC",
+    type: "Institution Publique",
+    country: "Madagascar 🇲🇬",
+    description:
+      "L'Office de l'Éducation de Masse et du Civisme (OEMC) est une institution publique malgache. ATM Madagascar a engagé des échanges avec cette institution en vue de développer une collaboration, dont la formalisation à travers une convention est actuellement en cours.",
+    logo: "/images/partners/oemc.png",
+    status: "en cours",
+  },
+  {
+    id: 8,
     name: "France Volontaires",
     type: "Organisme Public",
     country: "France 🇫🇷",
     description:
-      "Plateforme française du volontariat international d'échange et de solidarité. Partenaire potentiel.",
+      "France Volontaires est la plateforme française du volontariat international d'échange et de solidarité. ATM Madagascar envisage avec cet organisme des perspectives de collaboration autour du volontariat.",
     logo: "/images/partners/france-volontaires.png",
     status: "potentiel",
   },
   {
-    id: 8,
+    id: 9,
     name: "France Volontaires Madagascar",
     type: "Organisme Public",
     country: "Madagascar 🇲🇬",
     description:
-      "Antenne malgache de France Volontaires — espace volontariats à Madagascar. Partenaire potentiel.",
+      "France Volontaires Madagascar est l'antenne malgache de France Volontaires, espace de volontariats à Madagascar. ATM Madagascar envisage avec cette structure des perspectives de collaboration autour du volontariat.",
     logo: "/images/partners/france-volontaires-mg.png",
     status: "potentiel",
   },
